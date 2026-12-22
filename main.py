@@ -17,6 +17,8 @@
 # every third bar; between rebalances only stops act, because
 # churn pays fees for nothing. Fully deterministic: no clock,
 # no randomness, no environment reads, paper money only.
+# Revised after a synthetic-bars local run (60 batches, one
+# reply each, orders only on rebalance bars).
 import json
 import math
 import sys
